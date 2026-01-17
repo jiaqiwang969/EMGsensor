@@ -1,0 +1,12 @@
+/target/
+/recordings/
+serial_value_plot.json
+.DS_Store
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.swp
+*.bak
+.vscode/
+.idea/
